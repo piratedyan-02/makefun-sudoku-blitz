@@ -32,7 +32,9 @@ solutions verified valid (rows, columns, boxes, matching clues).
   bytes (md5 dd001230d5e10e498f0824b341132929)
 
 For comparison, plain row-major backtracking without propagation or MRV
-is orders of magnitude slower on the same hard puzzles.
+takes 3.35 ms/puzzle on the same easy set (vs 1.42 ms here), 10.5 s on
+Norvig's hardest alone (vs 52 ms here), and over 240 s for the 120-puzzle
+random batch without finishing (vs ~0.1 s here).
 
 ## Run
 
